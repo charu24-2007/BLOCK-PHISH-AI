@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+httpx
+slowapi
+redis
+joblib
+pandas
+numpy
+xgboost
+torch
+transformers
+dgl
+sqlalchemy
+psycopg2-binary
+scikit-learn
+python-dotenv
